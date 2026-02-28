@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Widget Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body style="font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;">
+  <h1>My External Website</h1>
+
+  <div id="form-widget"></div>
+
+  <script type="module">
+    import "http://localhost:5173/widget.js";
+
+    //You can replace it with real form id that you are getting from your dashboard and then it will work for that form of yours.
+    window.renderFormWidget("GZrhhafxGHlOVftxfRu7", "#form-widget");
+  </script>
+</body>
+
+</html>
