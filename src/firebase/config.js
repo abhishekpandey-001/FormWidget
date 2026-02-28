@@ -3,12 +3,12 @@ import { getAuth } from "firebase/auth"
 import { getFirestore } from "firebase/firestore"
 
 const firebaseConfig = {
-  apiKey: "AIzaSyD2hlMxDme2VaabHqVu7n9PiDrN0PKrYTg",
-  authDomain: "form-creator-3a327.firebaseapp.com",
-  projectId: "form-creator-3a327",
-  storageBucket: "form-creator-3a327.firebasestorage.app",
-  messagingSenderId: "626313033154",
-  appId: "1:626313033154:web:fa1cc38b64eee13ca7525b"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
 }
 
 const app = initializeApp(firebaseConfig)
